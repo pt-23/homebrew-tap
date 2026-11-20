@@ -25,7 +25,7 @@ attached to this repo's own `unodraw-v<version>` releases.
 
 ## wizfamily
 
-The [WizFamily](https://wizfamili.vercel.app) Studio CLI: write, check and upload lesson packs, for you or your AI agent.
+The [WizKidsFamily](https://www.wizkidsfamily.com) Studio CLI: write, check and upload lesson packs, for you or your AI agent.
 
 ```bash
 brew install pt-23/tap/wizfamily
