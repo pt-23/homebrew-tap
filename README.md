@@ -14,6 +14,19 @@ The cask here is the recipe; the app downloads come from
 [pt-23/braind-releases](https://github.com/pt-23/braind-releases).
 Bug reports go [there](https://github.com/pt-23/braind-releases/issues/new) too.
 
+## zDOS
+
+zDOS has a tap of its own:
+
+```bash
+brew tap pt-23/zdos
+brew trust pt-23/zdos
+brew install --cask pt-23/zdos/zdos
+```
+
+See [pt-23/homebrew-zdos](https://github.com/pt-23/homebrew-zdos); the downloads are in
+[pt-23/zdos-releases](https://github.com/pt-23/zdos-releases).
+
 ## unoDraw
 
 ```bash
